@@ -1,10 +1,10 @@
-@font-face{font-family:"DM";src:url("fonts/dmsans.woff2") format("woff2");font-weight:100 1000;font-style:normal;font-display:block;}
-@font-face{font-family:"CG";src:url("fonts/cormorant-500-normal.woff2") format("woff2");font-weight:500;font-style:normal;font-display:block;}
-@font-face{font-family:"CG";src:url("fonts/cormorant-600-normal.woff2") format("woff2");font-weight:600;font-style:normal;font-display:block;}
-@font-face{font-family:"CG";src:url("fonts/cormorant-400-italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:block;}
-@font-face{font-family:"Sym";src:url("fonts/symbol-star.woff2") format("woff2");font-weight:100 1000;font-style:normal;font-display:block;unicode-range:U+2726;size-adjust:120%;}
-@font-face{font-family:"Sym";src:url("fonts/symbol-dot.woff2") format("woff2");font-weight:100 1000;font-style:normal;font-display:block;unicode-range:U+30FB;}
-@font-face{font-family:"Sym2";src:url("fonts/symbol-star.woff2") format("woff2");font-weight:100 1000;font-style:normal;font-display:block;unicode-range:U+2726;size-adjust:104%;}
+@font-face{font-family:"DM";src:url("./dmsans.woff2") format("woff2");font-weight:100 1000;font-style:normal;font-display:block;}
+@font-face{font-family:"CG";src:url("./cormorant-500-normal.woff2") format("woff2");font-weight:500;font-style:normal;font-display:block;}
+@font-face{font-family:"CG";src:url("./cormorant-600-normal.woff2") format("woff2");font-weight:600;font-style:normal;font-display:block;}
+@font-face{font-family:"CG";src:url("./cormorant-400-italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:block;}
+@font-face{font-family:"Sym";src:url("./symbol-star.woff2") format("woff2");font-weight:100 1000;font-style:normal;font-display:block;unicode-range:U+2726;size-adjust:120%;}
+@font-face{font-family:"Sym";src:url("./symbol-dot.woff2") format("woff2");font-weight:100 1000;font-style:normal;font-display:block;unicode-range:U+30FB;}
+@font-face{font-family:"Sym2";src:url("./symbol-star.woff2") format("woff2");font-weight:100 1000;font-style:normal;font-display:block;unicode-range:U+2726;size-adjust:104%;}
 *{margin:0;padding:0;box-sizing:border-box}
 body{overflow-x:hidden;-webkit-text-size-adjust:none;text-size-adjust:none}
 #fit{position:relative;width:100%;overflow:hidden}
